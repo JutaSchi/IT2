@@ -1,0 +1,53 @@
+@startuml klassediagram
+title Boligmodell
+ 
+class Person {
+    # {static} myndighetsalder: int = 18
+    --
+    - navn: str
+    # fødselsår: int
+    --
+    + presenter(): str
+    + get_navn(): str
+    + er_myndig(år: int):bool
+}
+ 
+class Eier {
+    - eiendommer: list
+    --
+    + kjøp(hus: Hus)
+    + presenter():str
+}
+ 
+class Leietaker {
+    leie_per_mnd:int
+    --
+    betal_leie()
+    presenter()
+}
+ 
+class Hus {
+    adresse:str
+    byggeår:int
+    --
+    get_adresse()
+    get_areal()
+}
+ 
+class Rom {
+    navn:str
+    areal:int
+    get_areal()
+}
+ 
+'Arv:
+Person <|-- Eier
+Person <|-- Leietaker
+ 
+'Aggregering
+Eier o-- Hus
+ 
+'Composition
+Hus *-- Rom
+ 
+@enduml
