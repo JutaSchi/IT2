@@ -21,7 +21,7 @@ mest_gull=max(spillere, key=lambda rad:rad[2])
 
 mest_gull = max(spillere, key=lambda x:x[2])
 lavest_nivaa = min(spillere, key=lambda x:x[1])
- 
+
 print(f"\n{mest_gull[0]} har mest gull. Med {mest_gull[2]} gull.\n")
 print(f"{lavest_nivaa[0]} har lavest nivå. Med {lavest_nivaa[1]} nivåer.")
 

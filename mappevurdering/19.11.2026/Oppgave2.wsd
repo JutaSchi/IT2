@@ -1,0 +1,38 @@
+@startuml classDiagram
+    class Bok {
+        -String tittel
+        -String ISBN
+        -int utgivelsesår
+        -String baksidetekst
+    }
+
+    class Forfatter {
+        -String navn
+    }
+
+    class Forlag {
+        -String navn
+    }
+
+    class Skjønnlitteratur {
+        -String sjanger
+    }
+
+    class Fagbok {
+        -String fagområde
+    }
+
+
+    Bok "1..*" -- "1..*" Forfatter : skrevet av
+    Forlag "1" -- "0..*" Bok : gir ut
+    Bok <|-- Skjønnlitteratur
+    Bok <|-- Fagbok
+@enduml
+
+"""
+Lag et UML-diagram som modellerer denne problemstillingen: 
+En bokhandler ønsker å lage et program for å registrere bøkene
+i butikken. Alle bøker har minst én forfatter og gis ut av ett 
+forlag. Alle bøker har en tittel, et ISBN-nummer, et utgivelsesår 
+og en baksidetekst. Bøkene er enten skjønnlitterære, og da tilhører de en 
+sjanger, eller det er snakk om fagbøker, og da knyttes de til et fagområde."""

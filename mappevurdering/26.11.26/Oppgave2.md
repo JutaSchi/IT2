@@ -1,0 +1,3 @@
+Algoritmen tar inn et firesifret tall og sorterer sifrene fra størst til minst og fra minst til størst. Deretter trekker den det minste tallet fra det største tallet. Resultatet blir det nye tallet som brukes i neste runde.
+
+Dette gjentas flere ganger. For hver runde utføres den samme prosessen med det nye tallet. Algoritmen fortsetter helt til resultatet blir det samme som tallet var i forrige runde. Da stopper algoritmen og returnerer tallet. For firesifrede tall vil resultatet vanligvis bli 6174.

@@ -11,8 +11,6 @@ class Bankkonto:
         self.kontonummer= Bankkonto.neste_kontonummer
         Bankkonto.neste_kontonummer += 1
         self.saldo=0
-        
-    
 
     def sett_inn(self, belop):
             belop = Decimal(str(belop))
@@ -44,7 +42,6 @@ class Bankkonto:
             print(f"Du tok ut {belop:.2f} kr.")
             print(f"Ny saldo: {self._saldo:.2f} kr.")
             return True
-     
     def hent_saldo(self):
         return(
             f"Saldo: {self._saldo:.2f} kr."
@@ -128,5 +125,3 @@ while True:
         break
     else:
         print("error")
-
-
