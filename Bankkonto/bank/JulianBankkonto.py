@@ -68,7 +68,7 @@ class Kontoeier:
     f"Saldo: {self._saldo:.2f} kr."
                 )
 
-class BSUkonto[Bankkonto]:()
+class BSUkonto(Bankkonto):()
 """BSU konto har et annet innskudd per år system fordi man får høyere rente"""
 def __init__ (self, maks_beløp:int, total_innskudd_i_år:float):
     #super().
