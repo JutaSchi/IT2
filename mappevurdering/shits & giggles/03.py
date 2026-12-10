@@ -10,8 +10,7 @@ elever = {
 # a) Skriv ut elever og karakterer
 for navn, karakterer in elever.items():
     print(navn, karakterer)
-
-
+    
 # b) Beregn gjennomsnitt
 def beregn_gjennomsnitt(karakterer):
     return sum(karakterer) / len(karakterer)
